@@ -1,0 +1,21 @@
+{
+  "title": "Baixador do YouTube de Alta Qualidade",
+  "subtitle": "Baixe seus vídeos e músicas no melhor formato.",
+  "placeholder": "Cole seu link do YouTube aqui...",
+  "download": "Baixar",
+  "analyzing": "Analisando...",
+  "error_invalid_url": "URL inválida ou não é do YouTube",
+  "error_private": "Vídeo privado ou excluído",
+  "error_geo": "Vídeo bloqueado geograficamente",
+  "error_too_long": "Vídeo muito longo (> 3 horas)",
+  "error_no_format": "Formato indisponível para este vídeo",
+  "error_server_busy": "Servidor ocupado, aguarde... (Posição: {pos})",
+  "error_offline": "Conexão perdida (offline)",
+  "error_cancelled": "Download cancelado",
+  "maintenance": "🔧 Manutenção em andamento — Voltaremos em alguns minutos",
+  "terms": "Termos",
+  "privacy": "Privacidade",
+  "dmca": "DMCA",
+  "cookie_banner": "Usamos apenas cookies funcionais essenciais. Sem rastreamento.",
+  "cookie_accept": "Aceito"
+}

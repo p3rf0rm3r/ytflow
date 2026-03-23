@@ -1,0 +1,21 @@
+{
+  "title": "High Quality YouTube Downloader",
+  "subtitle": "Download your videos and music in the best format.",
+  "placeholder": "Paste your YouTube link here...",
+  "download": "Download",
+  "analyzing": "Analyzing...",
+  "error_invalid_url": "Invalid or non-YouTube URL",
+  "error_private": "Video is private or deleted",
+  "error_geo": "Video is geo-blocked",
+  "error_too_long": "Video too long (> 3 hours)",
+  "error_no_format": "Format unavailable for this video",
+  "error_server_busy": "Server busy, please wait... (Position: {pos})",
+  "error_offline": "Connection lost (offline)",
+  "error_cancelled": "Download cancelled",
+  "maintenance": "🔧 Maintenance in progress — Back in a few minutes",
+  "terms": "Terms",
+  "privacy": "Privacy",
+  "dmca": "DMCA",
+  "cookie_banner": "We only use essential functional cookies. No tracking.",
+  "cookie_accept": "I accept"
+}

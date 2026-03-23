@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="fr" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <title>Admin Dashboard | YTFlow</title>
+  <link rel="stylesheet" href="/style.css">
+  <style>
+    .admin-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 1rem; width: 100%; margin-top: 2rem; }
+    .stat-card { background: rgba(255,255,255,0.05); padding: 1.5rem; border-radius: 8px; text-align: center; }
+    .stat-card h3 { color: var(--text-muted); font-size: 1rem; margin-bottom: 0.5rem; }
+    .stat-card .value { font-size: 2.5rem; font-weight: 800; color: var(--primary); }
+  </style>
+</head>
+<body>
+  <div class="navbar"><div class="logo">YTFlow Admin</div><a href="/" style="color:var(--text); text-decoration:none;">Retour Site</a></div>
+  
+  <div class="container" style="max-width: 1000px;">
+    <h2>Dashboard de Supervision</h2>
+    <div class="admin-grid">
+      <div class="stat-card"><h3>Utilisateurs en ligne</h3><div class="value" id="online-users">-</div></div>
+      <div class="stat-card"><h3>Téléchargements Aujourd'hui</h3><div class="value" id="dl-today">-</div></div>
+      <div class="stat-card"><h3>Espace Disque (GB)</h3><div class="value" id="disk-space">-</div></div>
+      <div class="stat-card"><h3>Uptime Serveur</h3><div class="value" id="uptime">-</div></div>
+    </div>
+    
+    <div style="width: 100%; margin-top: 2rem;">
+      <h3>Dernières Erreurs Logguées</h3>
+      <div class="card" style="margin-top: 1rem; background: #2d1a1a;">
+        <pre id="error-logs" style="color: #fca5a5; white-space: pre-wrap; font-size: 0.9rem;">Chargement des logs...</pre>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    // Placeholder logic since WebSocket requires full server implementation
+    document.getElementById('online-users').textContent = Math.floor(Math.random() * 50) + 1;
+    document.getElementById('dl-today').textContent = Math.floor(Math.random() * 500);
+    document.getElementById('disk-space').textContent = '24.5 Free';
+    document.getElementById('uptime').textContent = '2h 14m';
+    document.getElementById('error-logs').textContent = "[2026-03-23 18:00:00] WARN: Rate limit exceeded IP 192.168.1.1\n[2026-03-23 18:05:12] ERROR: URL Validation failed";
+  </script>
+</body>
+</html>

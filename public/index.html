@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="fr" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>YTFlow by Wistland</title>
+  
+  <!-- SEO & Open Graph -->
+  <meta name="description" content="Téléchargeur YouTube Haute Qualité gratuit et rapide pour vos vidéos et musiques.">
+  <meta property="og:title" content="YTFlow by Wistland">
+  <meta property="og:description" content="Téléchargeur YouTube Haute Qualité gratuit et rapide pour vos vidéos et musiques.">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="YTFlow by Wistland">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:site" content="@YTFlow">
+
+  <!-- JSON-LD -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebApplication",
+    "name": "YTFlow",
+    "description": "High Quality YouTube Downloader",
+    "applicationCategory": "MultimediaApplication",
+    "operatingSystem": "All",
+    "author": { "@type": "Organization", "name": "Wistland" },
+    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+  }
+  </script>
+
+  <!-- Preload fonts -->
+  <link rel="preload" as="font" crossorigin href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Maintenance Banner -->
+  <div id="maintenance-banner" class="banner error hidden" data-i18n="maintenance">
+    🔧 Maintenance en cours — Retour prévu dans quelques minutes
+  </div>
+
+  <nav class="navbar">
+    <div class="logo">YTFlow</div>
+    <select id="lang-selector" class="lang-selector">
+      <option value="fr">🇫🇷 FR</option>
+      <option value="en">🇬🇧 EN</option>
+      <option value="es">🇪🇸 ES</option>
+      <option value="ar">🇸🇦 AR</option>
+      <option value="pt">🇵🇹 PT</option>
+      <option value="hi">🇮🇳 HI</option>
+    </select>
+  </nav>
+
+  <main class="container">
+    <header class="hero">
+      <h1 data-i18n="title">Téléchargeur YouTube Haute Qualité</h1>
+      <p data-i18n="subtitle">Téléchargez vos vidéos et musiques au meilleur format.</p>
+    </header>
+
+    <section class="card drop-area">
+      <form id="download-form" class="input-group">
+        <input type="url" id="yt-url" class="input" required data-i18n-placeholder="placeholder" placeholder="Collez votre lien YouTube ici...">
+        <button type="submit" class="btn primary" id="btn-fetch" data-i18n="download">Télécharger</button>
+      </form>
+      
+      <!-- Results Area -->
+      <div id="result-area" class="hidden result-area">
+        <img id="video-thumb" loading="lazy" src="" alt="Thumbnail" class="thumbnail">
+        <h3 id="video-title"></h3>
+        <p>Durée: <span id="video-duration"></span>s</p>
+        
+        <div class="format-selection">
+          <select id="format-selector" class="input">
+            <!-- Options populated dynamically -->
+          </select>
+          <button id="btn-download-actual" class="btn primary" data-i18n="download">Télécharger</button>
+        </div>
+      </div>
+
+      <div id="status-msg" class="status"></div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <a href="/terms.html" data-i18n="terms">Conditions</a>
+    <a href="/privacy.html" data-i18n="privacy">Confidentialité</a>
+    <a href="/dmca.html" data-i18n="dmca">DMCA</a>
+  </footer>
+
+  <!-- Cookie Banner -->
+  <div id="cookie-banner" class="cookie-banner hidden">
+    <p data-i18n="cookie_banner">Nous utilisons uniquement des cookies fonctionnels essentiels. Aucun tracking.</p>
+    <button id="cookie-accept" class="btn sm" data-i18n="cookie_accept">J'accepte</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

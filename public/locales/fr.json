@@ -1,0 +1,21 @@
+{
+  "title": "Téléchargeur YouTube Haute Qualité",
+  "subtitle": "Téléchargez vos vidéos et musiques au meilleur format.",
+  "placeholder": "Collez votre lien YouTube ici...",
+  "download": "Télécharger",
+  "analyzing": "Analyse en cours...",
+  "error_invalid_url": "URL invalide ou non YouTube",
+  "error_private": "Vidéo privée ou supprimée",
+  "error_geo": "Vidéo géo-bloquée",
+  "error_too_long": "Vidéo trop longue (> 3 heures)",
+  "error_no_format": "Format non disponible pour cette vidéo",
+  "error_server_busy": "Serveur occupé, veuillez patienter... (Position : {pos})",
+  "error_offline": "Connexion perdue (offline)",
+  "error_cancelled": "Téléchargement annulé",
+  "maintenance": "🔧 Maintenance en cours — Retour prévu dans quelques minutes",
+  "terms": "Conditions",
+  "privacy": "Confidentialité",
+  "dmca": "DMCA",
+  "cookie_banner": "Nous utilisons uniquement des cookies fonctionnels essentiels. Aucun tracking.",
+  "cookie_accept": "J'accepte"
+}
